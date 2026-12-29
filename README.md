@@ -8,4 +8,8 @@ This game is not an official Google product. Authors of this game may work for G
 
 Unfortunately Google has sunset the Stadia gameplatform and this game is no longer live, but you can watch the recorded demo on YouTube:
 
-[![Kube-derby demo](https://img.youtube.com/vi/am5Rrr2u6oQ/default.jpg)](https://www.youtube.com/live/am5Rrr2u6oQ)
+[![Kube-derby demo](images/kube-derby-demo.jpg)](https://www.youtube.com/live/am5Rrr2u6oQ)
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=am5Rrr2u6oQ" target="_blank">
+ <img src="images/kube-derby-demo.jpg" alt="Watch the demo" width="640" />
+</a>
